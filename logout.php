@@ -1,8 +1,8 @@
 <?php
-session_start(); // Inicjalizacja sesji
-session_unset(); // Usuwa wszystkie zmienne sesyjne, jak user_id i login
-session_destroy(); // Całkowicie niszczy sesję
+session_start(); 
+session_unset(); 
+session_destroy(); 
 
-header("location: index.php"); // Przekierowanie na stronę główną
+header("location: index.php"); 
 exit;
 ?>

@@ -69,6 +69,112 @@ h3 {
     font-size: 22px;
 }
 
+/* Filtr produktów (strona główna) */
+.product-filter {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px 20px;
+    margin-bottom: 28px;
+    padding: 18px 20px;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+}
+
+.product-filter label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+}
+
+.product-filter select,
+.product-filter input[type="text"] {
+    min-width: 160px;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.product-filter-search input[type="text"] {
+    min-width: 220px;
+}
+
+.product-filter-submit {
+    padding: 10px 22px;
+    background: #27ae60;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+}
+
+.product-filter-submit:hover {
+    background: #219150;
+}
+
+.product-filter-reset {
+    align-self: center;
+    font-size: 14px;
+    color: #555;
+    text-decoration: none;
+}
+
+.product-filter-reset:hover {
+    color: #27ae60;
+}
+
+.product-filter-empty {
+    margin: 10px 0 40px;
+    color: #777;
+    font-size: 15px;
+}
+
+/* Historia zakupów */
+.purchase-history-wrap {
+    overflow-x: auto;
+    margin-bottom: 40px;
+}
+
+.purchase-history-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.purchase-history-table th,
+.purchase-history-table td {
+    padding: 12px 16px;
+    text-align: left;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.purchase-history-table th {
+    background: #f9f9f9;
+    font-weight: 600;
+    color: #444;
+}
+
+.purchase-history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.purchase-history-table tbody tr:hover td {
+    background: #fcfcfc;
+}
+
 /* Układ siatki produktów */
 .grid { 
     display: grid; 
@@ -191,4 +297,47 @@ button[type="submit"] {
 
 button[type="submit"]:hover {
     background: #219150;
+}
+.card-actions-row {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.card-actions-row .btn-edit {
+    flex: 1;
+    min-width: 0;
+}
+
+.btn-edit {
+    background: #e8f5e9;
+    border: 1px solid #27ae60;
+    color: #27ae60;
+    padding: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-edit:hover {
+    background: #27ae60;
+    color: white;
+}
+
+.my-products-edit-box {
+    border: 1px solid #f0f0f0;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.my-products-edit-box h4 {
+    margin-bottom: 15px;
+}
+
+.my-products-msg {
+    color: #c0392b;
+    margin-bottom: 20px;
 }
